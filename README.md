@@ -85,3 +85,5 @@ Feel free to open issues or PRs. For development, run the backend and frontend c
 ## License
 
 This project is unlicensed. Add a `LICENSE` file if you want to apply an open-source license.
+
+Updated by Shreyas
